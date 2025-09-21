@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+body {
+  padding: 0px;
+  margin: 0px;
+}
